@@ -18,7 +18,7 @@
     "@angular/core": "22.3.2",
     "@angular/forms": "22.3.2",
     "@angular/platform-browser": "22.3.2",
-    "@lucide/angular": "1.87.0",
+    "@lucide/angular": "1.88.0",
     "@spartan-ng/brain": "1.11.2",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
