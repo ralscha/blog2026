@@ -8,7 +8,7 @@ tasks:
       - task --list-all
 
   up:
-    desc: Start PostgreSQL 18 locally
+    desc: Start PostgreSQL 19 locally
     cmds:
       - docker compose up -d
 
